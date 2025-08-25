@@ -1,0 +1,7 @@
+<div *ngIf="mostrar" 
+     class="p-4 my-2 text-sm rounded-lg"
+     [ngClass]="clases" 
+     role="alert">
+  <span class="font-medium">{{ tipo | uppercase }}!</span> {{ mensaje }}
+  <button (click)="cerrar()" class="ml-2 font-bold">X</button>
+</div>
